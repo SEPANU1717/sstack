@@ -1,0 +1,10 @@
+{
+  "name": "sstack",
+  "version": "0.1.0",
+  "description": "Spec it, build it, prove it, learn from it. Engineering skills for Claude Code and Codex that cover the whole development cycle with one agent by default.",
+  "author": { "name": "SEPANU1717", "url": "https://github.com/SEPANU1717" },
+  "homepage": "https://github.com/SEPANU1717/sstack",
+  "repository": "https://github.com/SEPANU1717/sstack",
+  "license": "MIT",
+  "keywords": ["sdd", "tdd", "workflow", "code-review", "verification", "skills", "claude-code", "codex"]
+}
