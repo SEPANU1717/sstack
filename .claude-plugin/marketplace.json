@@ -1,0 +1,12 @@
+{
+  "name": "sstack",
+  "description": "Engineering skills for Claude Code and Codex, from spec to merged change.",
+  "owner": { "name": "SEPANU1717" },
+  "plugins": [
+    {
+      "name": "sstack",
+      "source": "./",
+      "description": "Spec it, build it, prove it, learn from it. Engineering skills for Claude Code and Codex."
+    }
+  ]
+}
