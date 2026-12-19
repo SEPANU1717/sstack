@@ -19,7 +19,7 @@
 ```
 
 ```text
-/sstack:cross-review try to break this branch. only findings you can prove by running them.
+/sstack:cross-review in this fresh session, try to break this branch. only findings you can prove by running them.
 ```
 
 ```text
@@ -61,5 +61,5 @@ Watch a pull request in Claude Code. `/loop` is built in and asks again on a tim
 
 - Small edits need no flow.
 - Start a new session for each task.
-- Use `arena` only for choices that are expensive to undo.
+- `arena` compares two options in sequence. It implies no permission to spawn helpers.
 - Use a strong model to specify, plan and review. A cheaper one can often build a clear plan.

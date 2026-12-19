@@ -1,6 +1,6 @@
 {
   "name": "sstack",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Spec it, build it, prove it, learn from it. Engineering skills for Claude Code and Codex that cover the whole development cycle with one agent by default.",
   "author": { "name": "SEPANU1717", "url": "https://github.com/SEPANU1717" },
   "homepage": "https://github.com/SEPANU1717/sstack",

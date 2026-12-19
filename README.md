@@ -175,15 +175,23 @@ The agent must say which decision a principle changed.
 
 ## Agents
 
-One agent is the default, because each helper reads everything again and costs tokens. Features add
-one fresh reviewer, since authors miss their own mistakes. The plugin has two agents for Claude
-Code: [reviewer](agents/reviewer.md) and [verifier](agents/verifier.md). In Codex, open a new session
-for the review.
+One agent works in your session. It can use multiple skills and run independent
+tool calls in parallel. Only your explicit request for this task authorizes extra
+agents. Helpers cannot delegate. Asking for a review, unattended work or `arena`
+does not grant permission.
+
+For independent review, open a new session yourself and paste the builder's
+handoff. Use `/sstack:sdd-review <plan path>` in Claude Code or `$sdd-review <plan path>`
+in Codex. The plan stays in review until that session records a verdict.
+
+Version 0.3.0 replaces the two plugin agents with [review](skills/sdd-review/references/reviewer.md)
+and [verification](skills/drive-app/references/verifier.md) checklists. These are workflow
+instructions. They do not disable tools in your host. See [upgrading an existing project](docs/guide/01-setup.md).
 
 ## What it will not do
 
 - Commit, push, deploy, merge or change a shared database without your request.
-- Start a group of agents on its own.
+- Start even one helper on its own.
 - Change its own skills. `reflect` and `correct` propose, you decide.
 - Replace your CI, your tests or a human reviewer.
 

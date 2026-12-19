@@ -32,6 +32,14 @@ It reads the project, runs your commands, asks a few questions, and writes:
 Files you already have are never overwritten. Read the result and correct it. Wrong facts here affect
 every task.
 
+### Upgrading from 0.2.0 or earlier
+
+After updating the plugin, start a new session. Run `kit-init` and ask it to compare
+rules 7 and 8 with the [current starter](../../skills/kit-init/assets/project/AGENTS.md).
+Review the proposed edit. Updating a plugin does not rewrite project files.
+Keep any stricter local restrictions. Replace old reviewer and verifier commands
+with `sdd-review` in a new session and `drive-app` in the current session.
+
 ## 3. Give agents a way to check the app
 
 ```text

@@ -30,11 +30,10 @@ How skills map to Codex's tools is in the page the agents read:
 [tool-codex.md](../../skills/start/references/tool-codex.md).
 
 - Mention a skill by name, for example `$start`.
-- For a review, open a new session and write: `use sdd-review for <plan path>`.
+- For a review, open a new session yourself and write: `use sdd-review for <plan path>`.
 - Project skills live in `.agents/skills/`.
 
 ## Not verified yet
 
-- Whether Codex loads the files in this plugin's `agents/` folder. No flow needs them.
 - A run of any flow in Codex. Only installing the plugin was tested. Please open an issue if a skill
   behaves differently.

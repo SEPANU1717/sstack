@@ -11,7 +11,7 @@
 | 3. Approve the plan | Small plans with files, tests first, and risks | Check the size and the order |
 | 4. Build | A failing test, the code, a passing test, for each behavior | Nothing, unless it asks |
 | 5. Prove | The real app does it, with captures | Look at them |
-| 6. Review | A fresh reviewer's verdict with findings | Start it in a new session, or let the reviewer agent do it |
+| 6. Review | A fresh reviewer's verdict with findings | Open a new session and paste the review prompt |
 | 7. Ship | Small commits, then a pull request | Ask for each one |
 | 8. Learn | One or two proposed lessons | Accept or drop them |
 
@@ -26,7 +26,6 @@ Low-risk work with one plan can have its spec and plan approved together.
 
 ## When the review finds problems
 
-The builder fixes only those findings, each behavior fix starting with a test, and a fresh reviewer looks
-again. After three failed rounds the agent stops and asks, because the spec or the plan is probably wrong.
+The builder fixes only those findings, each behavior fix starting with a test, and you open a new session for another review. After three failed rounds the agent stops and asks, because the spec or the plan is probably wrong.
 
 Next: [Daily work](03-daily-flow.md).

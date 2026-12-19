@@ -35,7 +35,7 @@ How skills map to Claude Code's tools is in the page the agents read:
 [tool-claude-code.md](../../skills/start/references/tool-claude-code.md).
 
 - Commands have the plugin's name in front: `/sstack:start`.
-- `sstack:reviewer` and `sstack:verifier` are available as agents.
+- Open a new session for `/sstack:sdd-review`. Run `/sstack:drive-app` in your current session.
 - Skills in your project live in `.claude/skills/`. `create-verification-skill` puts the real file in
   `.agents/skills/` for every tool, and a short pointer in `.claude/skills/`.
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+- Require explicit permission for helpers on each task. No recursive delegation.
+- Replace registered reviewer and verifier agents with skill checklists.
+- Keep reviews in user-started sessions. Compare arena options sequentially.
+- Check delegation rules in CI. Existing projects should review [setup](docs/guide/01-setup.md).
+
 ## 0.2.0
 
 - Consolidated 25 principles under one index. Use `/sstack:principles <name>` in place of individual commands.
