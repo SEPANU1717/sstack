@@ -87,6 +87,9 @@ function checkSkill(root, skill) {
   if (!skill.quoted && /: | #/.test(skill.raw)) fail('description contains ": " or " #" and needs double quotes');
   if (!(skill.stage in STAGES)) fail(`unknown stage "${skill.stage}"`);
   if (skill.folder.startsWith("principle-")) fail("use skills/principles/references/ instead");
+  if (["arena", "cross-review"].includes(skill.folder) && !skill.manual) {
+    fail("requires manual invocation");
+  }
   if (skill.lines > 500) fail(`SKILL.md has ${skill.lines} lines, the limit is 500`);
   const codex = join(root, "skills", skill.folder, "agents", "openai.yaml");
   const blocked = existsSync(codex) && /allow_implicit_invocation:\s*false/.test(read(codex));
@@ -100,6 +103,24 @@ function checkText(root, file, names) {
   const errors = [];
   const where = relative(root, file).split(sep).join("/");
   const text = read(file);
+  if (/^(?:agents|\.claude\/agents|\.agents\/agents|skills\/kit-init\/assets\/project\/\.claude\/agents)\//.test(where)) {
+    errors.push(where + ": package checklists as references instead of an agent definition");
+  }
+  if (where.startsWith("skills/")) {
+    const instructions = text.replace(/\s+/g, " ");
+    // Catch known permissive guidance without rejecting ordinary helper scripts.
+    const automatic = [
+      /(?<!never )(?<!do not )\b(?:start|spawn|launch|create|dispatch) (?:an? |the )?(?:fresh |general |new |another )?(?:subagents?|agents?|helpers?|swarm)\b/i,
+      /\b(?:use|have|add) (?:an? |another )(?:fresh |general )?(?:subagents?|agents?|helper agent)\b/i,
+      /one agent unless you state a reason|start all candidates|or (?:by )?a fresh agent|add a helper only for a reason/i,
+    ];
+    if (automatic.some(pattern => pattern.test(instructions))) errors.push(where + ": possible automatic delegation");
+    const boundaries = ["skills/start/SKILL.md", "skills/start/references/delegation.md",
+      "skills/kit-init/assets/project/AGENTS.md"];
+    if (boundaries.includes(where) && !instructions.includes("Never spawn agents unless the user explicitly requests it for this task.")) {
+      errors.push(where + ": missing explicit request rule");
+    }
+  }
   const prose = text.replace(/```[\s\S]*?```/g, "").replace(/`[^`\n]*`/g, "");
   for (const [, target] of prose.matchAll(/\]\(([^)\s]+)\)/g)) {
     if (/^([a-z]+:|#|<)/i.test(target)) continue;
@@ -151,6 +172,7 @@ export function check(root) {
   }
 
   const plugin = JSON.parse(read(join(root, ".claude-plugin", "plugin.json")));
+  if (Object.hasOwn(plugin, "agents")) errors.push("plugin.json: unexpected agent registration");
   const latest = read(join(root, "CHANGELOG.md")).match(/^## (\d+\.\d+\.\d+)/m)?.[1];
   if (plugin.version !== latest) errors.push(`plugin.json is ${plugin.version}, CHANGELOG.md starts at ${latest}`);
 

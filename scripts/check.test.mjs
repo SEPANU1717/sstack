@@ -41,7 +41,23 @@ test("accepts a principle linked from the index", () => {
   assert.deepEqual(errorsFor(), []);
 });
 
+test("allows helper scripts and explicit prohibitions", () => {
+  put("skills/demo/references/flow.md", "Use the helper script. Do not spawn agents.");
+  assert.deepEqual(errorsFor(), []);
+});
+
 const cases = [
+  ["a registered agent", /agent definition/, () => put("agents/reviewer.md", "# Reviewer")],
+  ["a custom agent directory", /agent registration/, () =>
+    put(".claude-plugin/plugin.json", '{"version":"1.0.0","agents":"./roles/"}')],
+  ["automatic delegation in a flow", /automatic delegation/, () =>
+    put("skills/demo/references/flow.md", "Start a fresh helper for a new round.")],
+  ["the old project rule", /automatic delegation/, () =>
+    put("skills/kit-init/assets/project/AGENTS.md", "Use one agent unless you state a reason for more.")],
+  ["a missing router rule", /explicit request/, () =>
+    put("skills/start/SKILL.md", skill({ name: "start" }))],
+  ["implicit cross-review", /manual invocation/, () =>
+    put("skills/cross-review/SKILL.md", skill({ name: "cross-review" }))],
   ["a standalone principle", /use skills\/principles/, () => put("skills/principle-retry/SKILL.md", skill({ name: "principle-retry" }))],
   ["an unlisted principle", /missing from the principles index/, () => {
     put("skills/principles/SKILL.md", skill({ name: "principles" }));
