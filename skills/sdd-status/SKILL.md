@@ -23,7 +23,10 @@ metadata:
 1. Find the open plan and its latest report, review or pause note.
 2. Trust what the files record. Do not redo finished work. Check only that the
    tree matches them.
-3. Name the resume point, then continue with the skill that owns that step.
+3. For `in-review`, give the user a handoff unless they opened this fresh
+   session for review. Never launch a reviewer.
+4. Name the resume point, then continue with the skill that owns that step
+   only if the handoff is complete or no review is pending.
 
 ## Pause
 

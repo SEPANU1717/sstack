@@ -56,4 +56,5 @@ that shows the problem. Add a "Fix round N" section to the same report.
 
 ## Next
 
-`sdd-review` in a fresh session or by a fresh agent.
+Leave the plan in `in-review`. Give the user a prompt for a fresh session
+they open with `sdd-review`, the plan path, base commit and report path.

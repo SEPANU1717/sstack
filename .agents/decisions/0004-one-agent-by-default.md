@@ -1,6 +1,6 @@
 # 0004: One agent by default
 
-- Status: accepted, 2026-12-20
+- Status: superseded by [0006](0006-explicit-delegation.md), originally accepted, 2026-12-20
 
 ## Context
 

@@ -65,7 +65,7 @@ Correct the log, not the story. The audit never edits or removes a row, even an 
 
 ## Second look at the trail
 
-For high-risk or long unattended work, have a fresh agent, on another model if possible, read the trail before you hand back. Say so when you skip it. It flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky.
+For high-risk or long unattended work, flag the rows below yourself. Include the trail path in the handoff for the user to review in a separate session.
 
 - Decisions logged with weak or absent evidence.
 - Verification steps skipped or claimed without proof.

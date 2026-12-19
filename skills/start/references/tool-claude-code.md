@@ -6,9 +6,9 @@
 | The user calls a skill | `/sstack:<name>` from the plugin; `/<name>` when installed with npx |
 | Ask the user | `AskUserQuestion` if available, otherwise plain numbered questions |
 | Keep a step list | The todo or task tool if available, otherwise a short list in the reply |
-| Fresh reviewer or verifier | The `sstack:reviewer` or `sstack:verifier` agent. With npx there are no agents, so start a general agent and tell it to follow `sdd-review` or `drive-app`. |
-| Another model | A new Codex session on the same folder, or another `model` for the agent |
-| Own working copy for a helper | `isolation: "worktree"` on the agent, or `git worktree add` |
+| Independent review | Give the user a prompt for `sdd-review` in a new session they open |
+| Verification | Use `drive-app` in this session |
+| Another model | The user opens the other tool in the same project |
 | Wait for CI | `gh pr checks --watch` as a background command |
 | Repeat on a timer | `/loop 5m <request>`, started by the user |
 | Project skills folder | `.claude/skills/` |

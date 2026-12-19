@@ -29,7 +29,8 @@ plugin cannot load rules into it.
    going on.
 2. **Read the project:** manifests, scripts, CI, README, folders, and existing agent files.
 3. **Never overwrite.** For a file that exists, show what you would add and ask. Keep the
-   project's own rules; they win over the starter text.
+   project's own rules. For an earlier sstack setup, show the change to rules 7 and 8
+   in the [starter](assets/project/AGENTS.md). Keep stricter restrictions.
 4. **Copy** the starters from [assets/project/](assets/project/) and fill in every placeholder
    from what you found.
 5. **Run each command** before listing it as verified. Leave out what does not apply. Note

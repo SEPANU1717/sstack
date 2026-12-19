@@ -78,8 +78,9 @@ or a file you only read. Use `typescript-best-practices` for TypeScript logic,
 
 ## Rules that hold in every flow
 
-- **One agent.** Add a helper only for a reason named in
-  [references/delegation.md](references/delegation.md), and say the reason.
+- **One agent per session.** Never spawn agents unless the user explicitly requests it for this task.
+  Use skills in this session. Independent tool calls may run in parallel.
+  Never delegate recursively. Follow the [delegation limits](references/delegation.md).
 - **Loops end.** Every loop follows [references/loops.md](references/loops.md):
   a pass/fail goal, and a stop after three failed tries.
 - **Ask first** before a commit, push, deploy, new dependency, schema change,

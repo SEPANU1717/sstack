@@ -7,8 +7,10 @@ metadata:
 
 # Review
 
-You judge. You do not fix. Never review work that you wrote in this session; ask
-for a fresh session, a fresh agent or another tool.
+Review only in a fresh session opened by the user. If you built this change,
+hand back a review prompt and stop. Do not launch a reviewer or fix the code.
+For a diff without a plan, use the [diff review guide](references/reviewer.md)
+and report findings without changing files.
 
 **Writes:** `review-N-<slug>.md` and the plan's `status`. Nothing else.
 
@@ -56,4 +58,4 @@ Third failed round on one plan: stop and ask the user.
 
 ## Next
 
-Pass: `sdd-ship` when the user asks for the commit. Otherwise `sdd-implement`.
+Pass: `sdd-ship` when the user asks for the commit. Otherwise send findings back to the builder.

@@ -22,6 +22,8 @@ sstack is a set of skills for Claude Code and Codex. There is no build and there
 9. Text taken from elsewhere needs a compatible license and a line in `THIRD_PARTY_NOTICES.md`.
 10. Ask before committing, pushing or publishing. One logical change per commit, Conventional Commits. No AI
     attribution lines.
+11. Never spawn agents unless the user explicitly requests it for this task. Never delegate recursively.
+    Keep independent reviews in user-started sessions.
 
 ## When you change
 

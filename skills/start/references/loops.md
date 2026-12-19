@@ -9,7 +9,7 @@ goal -> smallest change -> check -> keep or undo -> note it -> repeat
 | Loop | One turn | Ends when |
 | --- | --- | --- |
 | Build | failing test, code, pass, clean up | every planned behavior passes |
-| Fix | review finding, fix, fresh review | review passes |
+| Fix | review finding, fix, handoff for user-started review | review passes |
 | Watch | read CI, fix the cause, check again | checks are green |
 | Learn | mistake, lesson, automated check | the mistake cannot recur unnoticed |
 

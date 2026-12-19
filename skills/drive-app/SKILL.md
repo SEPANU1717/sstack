@@ -7,6 +7,9 @@ metadata:
 
 # Drive the app
 
+For a claim with no edits requested, use the [verification guide](references/verifier.md)
+in this session while following the steps below.
+
 Passing tests show that code paths behave. This shows that the product does.
 
 1. **Look for `verify-<app>`** in the project's skills. If it exists, follow it. If the
