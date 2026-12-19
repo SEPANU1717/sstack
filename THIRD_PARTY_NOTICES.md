@@ -6,10 +6,10 @@ start several agents were reduced to one. The authors do not endorse sstack.
 
 | Source | License | Used in |
 | --- | --- | --- |
-| pstack | MIT, Copyright (c) 2026 Lauren Tan | `principle-*` except `principle-the-algorithm`; `architect`, `arena`, `blast-radius`, `clear-writing`, `correct`, `create-verification-skill`, `cross-review`, `debug`, `decision-log`, `explain-code`, `performance`, `pr-feedback`, `prototype`, `refactor`, `reflect`, `teach`, `typescript-best-practices`, `visual-check`, and the structure of `start` |
+| pstack | MIT, Copyright (c) 2026 Lauren Tan | `skills/principles/references/*.md` except `the-algorithm.md`; `architect`, `arena`, `blast-radius`, `clear-writing`, `correct`, `create-verification-skill`, `cross-review`, `debug`, `decision-log`, `explain-code`, `performance`, `pr-feedback`, `prototype`, `refactor`, `reflect`, `teach`, `typescript-best-practices`, `visual-check`, and the structure of `start` |
 | cursor-team-kit | MIT, Copyright (c) 2026 Cursor | `deslop`, `drive-app`, `fix-ci`, `fix-merge-conflicts`, `verify-this`, `work-summary` |
 | thermos | MIT, Copyright (c) 2026 Cursor | `quality-review`, `security/references/deep-review.md` |
-| dyl-stack | MIT, Copyright (c) 2026 Dylan Gattey | `principle-the-algorithm` |
+| dyl-stack | MIT, Copyright (c) 2026 Dylan Gattey | `skills/principles/references/the-algorithm.md` |
 
 ## MIT License
 

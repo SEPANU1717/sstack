@@ -23,12 +23,11 @@ Remove it with `claude plugin uninstall sstack@sstack`.
 | Name and description of skills that can start on their own | Every session |
 | Full `SKILL.md` | When the skill is used |
 | Files in `references/` and `assets/` | When the skill points to them |
-| Skills marked `disable-model-invocation`, such as the principles | When you call them, or when a flow reads the file |
+| Skills marked `disable-model-invocation`, such as `release` | When you call them, or when a flow reads the file |
 | This repository's `AGENTS.md`, `CLAUDE.md` and `docs/` | Never in your projects |
 
-See the cost with `claude plugin details sstack`. At 0.1.0 it estimates about 4,700 tokens for every session. That
-figure adds up all 73 skills, including those marked `disable-model-invocation`. Claude Code documents that the
-descriptions of those stay out of the context, so the real cost should be lower. We have not measured it.
+Use `claude plugin details sstack` for an estimate. Measure actual use separately.
+The principles index links to Markdown references that the agent opens on demand.
 
 ## Differences
 

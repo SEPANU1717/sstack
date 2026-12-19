@@ -1,6 +1,6 @@
 # 0003: Each principle is its own manual skill
 
-- Status: accepted, 2026-12-20
+- Status: superseded by [0005](0005-principle-references.md), originally accepted, 2026-12-20
 
 ## Context
 

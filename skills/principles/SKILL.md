@@ -7,51 +7,52 @@ metadata:
 
 # Principles
 
-Find the row that matches the moment, read that skill in full, and apply it. When a
-principle changes a decision, name it and say what it changed. A citation without a
-changed decision means the principle was not applied.
+Choose the most specific row for the decision in front of you. Open only its
+linked reference. Reuse it for the same decision. Open another only for a
+different decision or an explicit request. When a principle changes the work,
+name it and explain what changed. Project approvals still apply.
 
 ## Scope and design
 
 | Principle | Reach for it when |
 | --- | --- |
-| [The Algorithm](../principle-the-algorithm/SKILL.md) | Any change bigger than an obvious edit. Question the requirement first |
-| [Laziness Protocol](../principle-laziness-protocol/SKILL.md) | Sizing a diff, or tempted to add a layer |
-| [Subtract Before You Add](../principle-subtract-before-you-add/SKILL.md) | Adding to, refactoring or rewriting old code |
-| [Foundational Thinking](../principle-foundational-thinking/SKILL.md) | Before writing logic: types and data structures |
-| [Redesign From First Principles](../principle-redesign-from-first-principles/SKILL.md) | A new requirement meets an existing design |
-| [Minimize Reader Load](../principle-minimize-reader-load/SKILL.md) | Code is hard to trace |
-| [Outcome-Oriented Execution](../principle-outcome-oriented-execution/SKILL.md) | Planned rewrites and migrations |
-| [Experience First](../principle-experience-first/SKILL.md) | Product, UX or scope trade-offs |
-| [Exhaust the Design Space](../principle-exhaust-the-design-space/SKILL.md) | A new interaction or design with no precedent |
-| [Build the Lever](../principle-build-the-lever/SKILL.md) | Work that a script could do or prove |
+| [The Algorithm](references/the-algorithm.md) | A proposed solution may solve the wrong requirement |
+| [Laziness Protocol](references/laziness-protocol.md) | Sizing a diff, or tempted to add a layer |
+| [Subtract Before You Add](references/subtract-before-you-add.md) | Adding to, refactoring or rewriting old code |
+| [Foundational Thinking](references/foundational-thinking.md) | Before writing logic: types and data structures |
+| [Redesign From First Principles](references/redesign-from-first-principles.md) | A new requirement meets an existing design |
+| [Minimize Reader Load](references/minimize-reader-load.md) | Code is hard to trace |
+| [Outcome-Oriented Execution](references/outcome-oriented-execution.md) | Planned rewrites and migrations |
+| [Experience First](references/experience-first.md) | Product, UX or scope trade-offs |
+| [Exhaust the Design Space](references/exhaust-the-design-space.md) | A new interaction or design with no precedent |
+| [Build the Lever](references/build-the-lever.md) | Work that a script could do or prove |
 
 ## Architecture
 
 | Principle | Reach for it when |
 | --- | --- |
-| [Model the Domain](../principle-model-the-domain/SKILL.md) | Stateful logic, or branches that multiply |
-| [Boundary Discipline](../principle-boundary-discipline/SKILL.md) | Validation, error handling, framework adapters |
-| [Type System Discipline](../principle-type-system-discipline/SKILL.md) | Designing types or signatures |
-| [Make Operations Idempotent](../principle-make-operations-idempotent/SKILL.md) | Commands and jobs that can crash or retry |
-| [Migrate Callers Then Delete Legacy APIs](../principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | Replacing an internal API |
-| [Separate Before Serializing Shared State](../principle-separate-before-serializing-shared-state/SKILL.md) | Two writers could touch the same thing |
+| [Model the Domain](references/model-the-domain.md) | Stateful logic, or branches that multiply |
+| [Boundary Discipline](references/boundary-discipline.md) | Validation, error handling, framework adapters |
+| [Type System Discipline](references/type-system-discipline.md) | Designing types or signatures |
+| [Make Operations Idempotent](references/make-operations-idempotent.md) | Commands and jobs that can crash or retry |
+| [Migrate Callers Then Delete Legacy APIs](references/migrate-callers-then-delete-legacy-apis.md) | Replacing an internal API |
+| [Separate Before Serializing Shared State](references/separate-before-serializing-shared-state.md) | Two writers could touch the same thing |
 
 ## Proof
 
 | Principle | Reach for it when |
 | --- | --- |
-| [Prove It Works](../principle-prove-it-works/SKILL.md) | Before saying done |
-| [Fix Root Causes](../principle-fix-root-causes/SKILL.md) | Debugging |
-| [Attack the Premise](../principle-attack-the-premise/SKILL.md) | Two fixes failed the same check |
-| [Sequence Verifiable Units](../principle-sequence-verifiable-units/SKILL.md) | Work with many steps, and the order of commits |
-| [Test Behavior, Not Implementation](../principle-test-behavior-not-implementation/SKILL.md) | Writing, changing or keeping a test |
-| [Explain the Number](../principle-explain-the-number/SKILL.md) | Before trusting or reporting a measurement |
+| [Prove It Works](references/prove-it-works.md) | Before saying done |
+| [Fix Root Causes](references/fix-root-causes.md) | Debugging |
+| [Attack the Premise](references/attack-the-premise.md) | Two fixes failed the same check |
+| [Sequence Verifiable Units](references/sequence-verifiable-units.md) | Work with many steps, and the order of commits |
+| [Test Behavior, Not Implementation](references/test-behavior-not-implementation.md) | Writing, changing or keeping a test |
+| [Explain the Number](references/explain-the-number.md) | Before trusting or reporting a measurement |
 
 ## Working with agents
 
 | Principle | Reach for it when |
 | --- | --- |
-| [Guard the Context Window](../principle-guard-the-context-window/SKILL.md) | Large outputs, long files, repeated reads |
-| [Never Block on the Human](../principle-never-block-on-the-human/SKILL.md) | Tempted to ask about reversible work |
-| [Encode Lessons in Structure](../principle-encode-lessons-in-structure/SKILL.md) | Writing the same instruction twice |
+| [Guard the Context Window](references/guard-the-context-window.md) | Large outputs, long files, repeated reads |
+| [Never Block on the Human](references/never-block-on-the-human.md) | Tempted to ask about reversible work |
+| [Encode Lessons in Structure](references/encode-lessons-in-structure.md) | Writing the same instruction twice |

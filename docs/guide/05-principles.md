@@ -1,8 +1,13 @@
 # Steer with principles
 
-sstack has twenty-five principles, one skill each. `start` reads their index once per task, and opens the
-full text when a decision calls for it. You can use the names to redirect an agent in a few words, because
-each name points at a complete rule.
+One skill indexes 25 references. For a retry bug, ask
+`/sstack:start prevent duplicate receipts on retry. Make operations idempotent.`
+The agent opens [the retry principle](../../skills/principles/references/make-operations-idempotent.md)
+and checks what happens when the same request arrives twice. A typo or a factual
+question skips the index unless you name a principle.
+
+If you used an individual principle command before 0.2.0, use
+`/sstack:principles <principle name>` or mention the name with `$principles` in Codex.
 
 | You notice | Say |
 | --- | --- |

@@ -1,6 +1,6 @@
 # sstack
 
-**Spec it, build it, prove it, learn from it.** 73 skills for Claude Code and Codex that take a
+**Spec it, build it, prove it, learn from it.** 48 skills for Claude Code and Codex that take a
 change from idea to merged pull request. One agent does the work, you approve the moments that
 matter, and nothing counts as done until it was seen working.
 
@@ -31,9 +31,23 @@ npx skills add SEPANU1717/sstack -g -a claude-code -a codex
 
 Choose one way per tool. Installing twice gives you every skill twice.
 
+## Check a fresh clone
+
+Use Node.js 22 or newer. The checks have no package dependencies.
+
+```bash
+git clone https://github.com/SEPANU1717/sstack.git
+cd sstack
+node scripts/check.mjs
+node --test
+```
+
+To try the checkout locally, run `claude --plugin-dir .` from the clone.
+To work in another project, install the plugin above and open that project.
+
 ## Get started
 
-1. In your project, run `/sstack:kit-init` once. It writes a short `AGENTS.md`, a `CLAUDE.md` that
+1. In your project, run `/sstack:kit-init` in Claude Code or `$kit-init` in Codex once. It writes a short `AGENTS.md`, a `CLAUDE.md` that
    imports it, and `.agents/project.md` with commands it has tried.
 2. Begin every real task with `/sstack:start` and say what you want.
 
@@ -53,7 +67,7 @@ New here? The [guide](docs/guide/README.md) walks through a first feature.
 flowchart TD
     A["You: goal, done, proof"] --> B["start"]
     B --> C{"What kind of work?"}
-    C -->|Question| Q["explain-code"]
+    C -->|Question| Q["Read-only lookup, explain-code or teach"]
     C -->|Small fix| T["Edit and check"]
     C -->|Bug| D["debug: find the cause"]
     C -->|Feature| S["sdd-specify: decide"]
@@ -72,13 +86,14 @@ flowchart TD
     H --> L["reflect: keep the lesson"]
 ```
 
-Three layers, each loaded only when needed:
+Four layers, each loaded only when needed:
 
 | Layer | Where | When an agent reads it |
 | --- | --- | --- |
 | Rules | Your project's `AGENTS.md` | Every session, so it stays short |
 | Router | `start` and its flows | At the beginning of a task |
-| Skills and principles | One folder each, with a `SKILL.md` | When a step or a decision needs it |
+| Skills | `skills/<name>/SKILL.md` | When a workflow step needs it |
+| Principles | `skills/principles/references/` | When a decision calls for one |
 
 At the start of a session, an agent sees only the name and description of each skill that may start
 on its own. It reads a full `SKILL.md` when it uses that skill. Skills marked "when called" wait for
@@ -144,7 +159,8 @@ More in the [recipes](docs/guide/07-recipes.md).
 
 ## Principles
 
-Twenty-five short rules, one skill each. You do not run them. You use their names to steer:
+One [index](skills/principles/SKILL.md) links to 25 documents. Name one directly with
+`/sstack:principles make operations idempotent` or include it in your goal.
 
 ```text
 subtract before you add. delete the old adapters first, then design what is left.

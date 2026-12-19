@@ -15,7 +15,8 @@ sstack is a set of skills for Claude Code and Codex. There is no build and there
    move details into `references/`.
 5. No tool names, model names or prices in skills. Differences go into `skills/start/references/tool-*.md`.
 6. A skill that commits, publishes or spends a lot runs only when called: `disable-model-invocation: true`
-   together with `agents/openai.yaml`. Principles are always like this.
+   together with `agents/openai.yaml`. Keep principles as indexed Markdown files in
+   `skills/principles/references/`.
 7. Other skills are opened by path, `../<name>/SKILL.md`, because tools refuse to auto-start those.
 8. One owner per rule. Link to it instead of repeating it.
 9. Text taken from elsewhere needs a compatible license and a line in `THIRD_PARTY_NOTICES.md`.

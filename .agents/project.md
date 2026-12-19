@@ -25,7 +25,7 @@ Markdown skills, two JSON manifests, and one Node script (22 or newer) without d
 
 - `skills/<name>/`: `SKILL.md`, and if needed `references/`, `assets/`, `scripts/`, `agents/openai.yaml`
 - `skills/start/`: the router, its flows and the tool pages
-- `skills/principle-*/`: one principle each, indexed by `skills/principles/`
+- `skills/principles/references/`: one file per principle, indexed by `skills/principles/SKILL.md`
 - `skills/kit-init/assets/project/`: the files a new project receives
 - `agents/`: reviewer and verifier for Claude Code
 - `docs/guide/` for people, `docs/harness/` per tool, `docs/skills.md` generated

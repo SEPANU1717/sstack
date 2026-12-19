@@ -53,26 +53,28 @@ Open the flow file and follow it. Open a skill only when its step arrives.
 No row fits: say so, propose a short list of steps that each end in a check,
 and follow that.
 
-## 4. Load the principles
+## 4. Choose guidance at the decision
 
-Read [the principles index](../principles/SKILL.md) once per task. Open the full
-`principle-*` skill when its row matches a decision you are about to make, and
-tell the user what it changed.
+Skip the index for quick edits and factual questions unless the user names a
+principle. For a design, debugging, scope or test decision, use the
+[principles index](../principles/SKILL.md) and open only the matching reference.
+For example, a retry that sends two receipts needs idempotency.
 
 ## 5. Open skills
 
 Each skill lives next to this one at `../<name>/SKILL.md`. Read that file and
-follow it. This works in every tool, including for skills that are set to run
-only when called.
+follow it. Reuse guidance already read for this step. Repeat verification after
+a relevant change. Independent reviewers always run their own checks.
 
 Tool names differ between agents. Once per session, read the page for yours:
 [Claude Code](references/tool-claude-code.md) or
 [Codex](references/tool-codex.md).
 
-Let the touched files choose the stack skills: `.ts` and `.tsx` open
-`typescript-best-practices`, components open `react-best-practices` and
-`ui-quality`, styles open `tailwind-tokens`, Rust opens `rust-best-practices`,
-and a desktop shell opens `tauri-best-practices`.
+Choose stack skills for the code being changed. Skip them for a text-only edit
+or a file you only read. Use `typescript-best-practices` for TypeScript logic,
+`react-best-practices` for React behavior, `ui-quality` for UI changes,
+`tailwind-tokens` for Tailwind styling, `rust-best-practices` for Rust and
+`tauri-best-practices` for Tauri integration.
 
 ## Rules that hold in every flow
 
