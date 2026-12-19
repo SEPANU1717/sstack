@@ -18,7 +18,6 @@ export const STAGES = {
   ship: "Commits and pull requests",
   operate: "Release and operate",
   learn: "Track and learn",
-  principle: "Principles",
 };
 
 const read = (path) => readFileSync(path, "utf8").replace(/\r\n/g, "\n");
@@ -87,7 +86,7 @@ function checkSkill(root, skill) {
   if (skill.description.length < 40 || skill.description.length > 1024) fail("description must be 40 to 1024 characters");
   if (!skill.quoted && /: | #/.test(skill.raw)) fail('description contains ": " or " #" and needs double quotes');
   if (!(skill.stage in STAGES)) fail(`unknown stage "${skill.stage}"`);
-  if (skill.stage === "principle" && !skill.manual) fail("a principle must be manual");
+  if (skill.folder.startsWith("principle-")) fail("use skills/principles/references/ instead");
   if (skill.lines > 500) fail(`SKILL.md has ${skill.lines} lines, the limit is 500`);
   const codex = join(root, "skills", skill.folder, "agents", "openai.yaml");
   const blocked = existsSync(codex) && /allow_implicit_invocation:\s*false/.test(read(codex));
@@ -127,6 +126,15 @@ export function check(root) {
   const names = new Set(skills.map((skill) => skill.name));
   const errors = skills.flatMap((skill) => checkSkill(root, skill));
   const files = walk(root);
+  const principles = join(root, "skills", "principles");
+  if (names.has("principles")) {
+    const index = read(join(principles, "SKILL.md"));
+    const links = new Set(Array.from(index.matchAll(/\]\((references\/[^)]+\.md)\)/g), match => match[1]));
+    for (const file of walk(join(principles, "references"))) {
+      const path = relative(principles, file).split(sep).join("/");
+      if (path.endsWith(".md") && !links.has(path)) errors.push(path + ": missing from the principles index");
+    }
+  }
 
   for (const entry of readdirSync(join(root, "skills"))) {
     if (statSync(join(root, "skills", entry)).isDirectory() && !existsSync(join(root, "skills", entry, "SKILL.md"))) {

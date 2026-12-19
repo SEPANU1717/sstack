@@ -35,7 +35,18 @@ test("accepts a valid kit", () => {
   assert.deepEqual(errorsFor(), []);
 });
 
+test("accepts a principle linked from the index", () => {
+  put("skills/principles/SKILL.md", skill({ name: "principles", body: "[Retry](references/retry.md)" }));
+  put("skills/principles/references/retry.md", "# Retry");
+  assert.deepEqual(errorsFor(), []);
+});
+
 const cases = [
+  ["a standalone principle", /use skills\/principles/, () => put("skills/principle-retry/SKILL.md", skill({ name: "principle-retry" }))],
+  ["an unlisted principle", /missing from the principles index/, () => {
+    put("skills/principles/SKILL.md", skill({ name: "principles" }));
+    put("skills/principles/references/retry.md", "# Retry");
+  }],
   ["a name that differs from the folder", /does not match the folder/, () => put("skills/demo/SKILL.md", skill({ name: "other" }))],
   ["an unquoted colon in a description", /needs double quotes/, () => put("skills/demo/SKILL.md", skill({ description: "Does a thing: badly. Use when a test needs a broken skill." }))],
   ["a description that is too short", /40 to 1024/, () => put("skills/demo/SKILL.md", skill({ description: "Short." }))],
