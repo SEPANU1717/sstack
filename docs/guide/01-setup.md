@@ -5,6 +5,16 @@
 Follow the page for your tool: [Claude Code](../harness/claude-code.md) or
 [Codex](../harness/codex.md). Start a new session afterwards.
 
+In Codex, replace `/sstack:` with `# Set up
+
+## 1. Install the plugin
+
+Follow the page for your tool: [Claude Code](../harness/claude-code.md) or
+[Codex](../harness/codex.md). Start a new session afterwards.
+
+ throughout this guide. For example, use
+`$kit-init` once and `$start` for a task.
+
 ## 2. Prepare the project
 
 ```text
