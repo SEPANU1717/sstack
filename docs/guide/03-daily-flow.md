@@ -16,7 +16,8 @@ narrows the search.
 /sstack:explain-code why do we write the order twice?
 ```
 
-Read-only. You get the answer first, then the code and history behind it.
+For a quick lookup, use `/sstack:start` and ask the question. The agent reads the relevant files
+and skips the principles index. Use `explain-code` for a deeper trace or `teach` for a walkthrough.
 
 ## Refactors
 

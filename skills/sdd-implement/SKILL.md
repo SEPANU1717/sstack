@@ -20,7 +20,7 @@ work, change the spec or plan content, commit or push.
 2. **Check the tree** with `git status`. A file you need has changes you did not
    make: stop and report.
 3. **Set** the plan to `building` and open the skills it lists, plus the stack
-   skills for the files you touch.
+   skills for the logic or UI you change. Skip stack guidance for text-only edits.
 4. **Look around** before editing. Follow the naming, error handling and
    structure of nearby code. Reuse what exists.
 5. **Build task by task** with `test-driven-development`. Check each task before

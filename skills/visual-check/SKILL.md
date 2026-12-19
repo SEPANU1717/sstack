@@ -43,5 +43,5 @@ ask.
 ## Output
 
 The verdict (`VERIFIED`, `NOT VERIFIED` or `INCONCLUSIVE`), the rows with their result,
-and the paths of both captures. Then apply `ui-quality`: matching a design does not make
-it accessible.
+and the paths of both captures. Return the evidence to the caller. Record accessibility
+separately. A visual match alone cannot establish it.

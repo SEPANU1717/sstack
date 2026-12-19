@@ -5,8 +5,8 @@
 | Decide | `sdd-specify` | `spec.md` | User approves |
 | Plan | `sdd-plan`; `architect` when a boundary or data shape changes | `plan-N-*.md` | User approves |
 | Build | `sdd-implement`, `test-driven-development`, stack skills | code, `impl-N-*.md` | Checks pass |
-| Prove | `drive-app` or the project's `verify-*` skill; `ui-quality`, `visual-check` for UI | evidence in `impl-N-*.md` | The real app does it |
-| Review | `sdd-review`, `quality-review`; `security`, `blast-radius`, `cross-review` when high-risk | `review-N-*.md` | Fresh reviewer passes it |
+| Prove | Use the evidence from `sdd-implement`. Run missing checks with the project verifier or `drive-app`. For UI follow `ui-quality` once | evidence in `impl-N-*.md` | The real app does it |
+| Review | `sdd-review` owns quality and security checks. Add `blast-radius` and `cross-review` when high-risk | `review-N-*.md` | Fresh reviewer passes it |
 | Ship | `sdd-ship`, then `open-pr` | commits, PR | User asks for each |
 | Learn | `reflect` | proposals | User approves |
 

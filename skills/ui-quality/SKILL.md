@@ -68,11 +68,11 @@ name per thing across the app.
 
 ## Prove it
 
-1. Open the screen with `drive-app` and capture each state and width.
+1. Reuse current captures for the same build, data and viewport. Use `drive-app` for missing states and widths.
 2. Do the main task with the keyboard only.
 3. Run the project's accessibility checker if it has one. Automated tools find only part
    of the problems.
-4. If there is a design, run `visual-check`.
+4. Run `visual-check` once when comparing with a design or a previous version.
 
 ## Output
 

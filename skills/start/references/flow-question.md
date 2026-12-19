@@ -2,10 +2,11 @@
 
 Read-only. The output is an answer, not a change.
 
-1. Open `explain-code`. Trace the real code; for "why", read the history.
-2. If the user wants to learn the topic, open `teach` instead.
-3. If the question is a choice between options that a run could settle, open
-   `prototype`.
+1. Trace the relevant code. Read history for "why" questions.
+2. For a walkthrough choose `teach`. For a deeper code trace choose `explain-code`.
+   Skip both for a simple lookup.
+3. If a choice needs an experiment that writes files, propose a separate
+   `prototype` task and keep this answer read-only.
 4. Answer first, then the evidence with `path:line`. Separate what you confirmed
    from what you infer. Push back when the premise is wrong.
 
