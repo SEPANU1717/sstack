@@ -31,7 +31,7 @@ start on their own: you call them, or a flow opens them.
 | Skill | What it does | Starts |
 | --- | --- | --- |
 | [architect](../skills/architect/SKILL.md) | Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape. | When it fits |
-| [arena](../skills/arena/SKILL.md) | Have separate agents attempt the same design or artifact, pick the best as a base and merge the strongest parts of the others. Costly. Use only when the user asks for it or agrees to it for a choice that is expensive to undo. | When called |
+| [arena](../skills/arena/SKILL.md) | Compare two candidate solutions sequentially against one rubric when the user asks for an arena comparison. | When called |
 | [prototype](../skills/prototype/SKILL.md) | Build a small throwaway version to settle a design, layout, behavior or technical choice by looking at it run. Use when two approaches are debated, a UI direction is open, or the user says "try it", "mock it up" or "which is better". | When it fits |
 | [sdd-plan](../skills/sdd-plan/SKILL.md) | Write one or more small implementation plans for an approved spec, with evidence from the code, test-first tasks and a consistency check against the spec. Use after a spec is approved, or when the user asks how to build or split a specified feature. | When it fits |
 
@@ -77,7 +77,7 @@ start on their own: you call them, or a flow opens them.
 | Skill | What it does | Starts |
 | --- | --- | --- |
 | [blast-radius](../skills/blast-radius/SKILL.md) | Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust. | When it fits |
-| [cross-review](../skills/cross-review/SKILL.md) | Have an agent on a different model, such as Codex reviewing Claude's work or the reverse, try to break a change or plan, and keep only findings proven by a run. Use for high-risk changes, or when the user asks for a second opinion, a stress test or blind spots. | When it fits |
+| [cross-review](../skills/cross-review/SKILL.md) | Stress-test a change or plan in a fresh user-started session and keep only findings proven by a run. Use for a requested second opinion. | When called |
 | [quality-review](../skills/quality-review/SKILL.md) | Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use for a code quality review, a structure or architecture review, a deep quality audit, or as the structure step of sdd-review. | When it fits |
 | [sdd-review](../skills/sdd-review/SKILL.md) | Independently review an implementation against its spec, plan and real diff, run the checks, and record a pass, changes-requested or blocked verdict. Use when a plan is in-review, or the user asks to review, QA or approve work built from a plan. | When it fits |
 | [security](../skills/security/SKILL.md) | Specify, build and review security and privacy controls for authentication, authorization, money, uploads, personal data, secrets, external input, dependencies and production settings. Use whenever a change touches one of these, even a small one, or when the user asks for a security review. | When it fits |

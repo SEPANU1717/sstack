@@ -11,4 +11,4 @@ Before writing code, trace every system the change touches, then sketch two diff
 
 Show both shapes to the user when the choice is costly to undo, and name the one you recommend.
 
-For a large or contested design, offer the `arena` skill instead of sketching alone. It uses more agents, so the user decides.
+For a contested design, compare alternatives in this session. Use `arena` only on request.
