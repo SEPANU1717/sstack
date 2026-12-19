@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "sstack": {
+      "source": { "source": "github", "repo": "SEPANU1717/sstack" }
+    }
+  },
+  "enabledPlugins": {
+    "sstack@sstack": true
+  }
+}
